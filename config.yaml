@@ -1,0 +1,11 @@
+max_iterations: 10
+target_pass_rate: 0.90
+model: "claude-sonnet-4-20250514"
+analyzer_model: "claude-sonnet-4-20250514"
+improver_model: "claude-sonnet-4-20250514"
+task_timeout_seconds: 30
+agent_max_tokens: 4096
+workspace_dir: "workspace"
+traces_dir: "traces"
+analysis_dir: "analysis"
+results_dir: "results"
